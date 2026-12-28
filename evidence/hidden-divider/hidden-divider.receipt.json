@@ -1,0 +1,120 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "5a361a928ec0e567076b819832f5909175014214fc2492db6fbd34456e295e53",
+    "stateRoot": "sha256-ebc7c59c25f1f6bca4cf2363457aa72fe169bd405c1b96f32f6cf4e06f025ad6"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_b6c7d0a7e910443bb6f058d4",
+    "createdAt": "2026-12-25T02:29:35.801Z",
+    "imageId": "cluefold",
+    "byteSha256": "5a361a928ec0e567076b819832f5909175014214fc2492db6fbd34456e295e53",
+    "stateRoot": "sha256-ebc7c59c25f1f6bca4cf2363457aa72fe169bd405c1b96f32f6cf4e06f025ad6",
+    "query": "old clue sheet right count wrong square",
+    "match": "all",
+    "hitCount": 1,
+    "durationMs": 40,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-ebc7c59c25f1f6bca4cf2363457aa72fe169bd405c1b96f32f6cf4e06f025ad6",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 4,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "old",
+              "phrase": false
+            },
+            {
+              "text": "clue",
+              "phrase": false
+            },
+            {
+              "text": "sheet",
+              "phrase": false
+            },
+            {
+              "text": "right",
+              "phrase": false
+            },
+            {
+              "text": "count",
+              "phrase": false
+            },
+            {
+              "text": "wrong",
+              "phrase": false
+            },
+            {
+              "text": "square",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-deab9d0915a9d30da494ade42b61fe87641316589bd22dabdd874124da161944",
+      "hits": [
+        {
+          "objectId": "sha256-f70f2b140049e26ea9c2f1b46a219e5340f85c57a9e2c43effab0463e61dbd59",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-8c1e614076bd6b2ec82d0dd71253d06e57a4173a37bbcfde0205afa6d61b5261"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-ebc7c59c25f1f6bca4cf2363457aa72fe169bd405c1b96f32f6cf4e06f025ad6",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-deab9d0915a9d30da494ade42b61fe87641316589bd22dabdd874124da161944",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-f70f2b140049e26ea9c2f1b46a219e5340f85c57a9e2c43effab0463e61dbd59",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-de6e89acb0968f7ce9bcb6569b59c93d80f263b1558602c08b3690be7bb88bd1"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-f70f2b140049e26ea9c2f1b46a219e5340f85c57a9e2c43effab0463e61dbd59",
+        "start": 0,
+        "end": 796
+      }
+    ]
+  }
+}
